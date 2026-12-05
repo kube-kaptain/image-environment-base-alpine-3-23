@@ -1,4 +1,4 @@
-FROM alpine:3.23.2
+FROM alpine:3.23.8
 # Always use the most specific tag possible
 
 # Architecture from build system (used for binary downloads)
