@@ -39,6 +39,7 @@ RUN apk add \
     openssl \
     procps \
     time \
+    tzdata \
     which \
     --no-cache
 
